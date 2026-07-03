@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Support | Veloce Systems</title>
+  <meta name="description" content="Reach out to the Veloce help desk. Submit inquiries regarding technical orders, hardware warranties, or commercial b2b custom supply chains.">
+  <meta name="keywords" content="customer support, tech hardware warranty, corporate inquiries, custom orders">
+  <meta name="author" content="Veloce Dev Team">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner" class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" aria-label="Veloce Home Page"><strong>VELOCE</strong><span class="logo-dot">.</span></a>
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+          <li class="cart-nav-item">
+            <a href="cart.html" class="nav-link cart-link-badge" aria-label="View Shopping Cart">
+              Cart <span id="cart-counter-badge" class="cart-badge-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="contact-section" aria-labelledby="contact-main-title">
+      <div class="contact-grid-container">
+        
+        <!-- Info Content Block Column -->
+        <div class="contact-info-panel">
+          <h1 id="contact-main-title">Connect with Our Help Desk</h1>
+          <p class="lead-narrative">Have a question regarding device specifications, order status tracking, or enterprise volume accounts? Drop our technical desk a line below.</p>
+          
+          <div class="contact-meta-cards">
+            <div class="meta-card">
+              <h3>Corporate Headquarters</h3>
+              <p>Veloce Systems Inc.<br>100 Innovation Way, Suite 400<br>Tech District, CA 94016</p>
+            </div>
+            <div class="meta-card">
+              <h3>Response SLA</h3>
+              <p>Our average support response window sits under 24 business hours for technical engineering queries.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fully Accessible Form UI Block Column -->
+        <div class="contact-form-panel">
+          <!-- 
+            We use 'novalidate' to bypass default, unstylable browser tooltips,
+            allowing our custom accessible JS validation block in app.js to process errors smoothly.
+          -->
+          <form id="support-contact-form" class="accessible-form" novalidate>
+            <h2>Inquiry Form</h2>
+            
+            <!-- Global Status Alert Frame for Screen Readers -->
+            <div id="form-alert-container" role="alert" aria-live="assertive" class="form-alert-banner hidden"></div>
+
+            <div class="form-field-group">
+              <label for="contact-name">Full Name <span class="req-indicator" aria-hidden="true">*</span></label>
+              <input 
+                type="text" 
+                id="contact-name" 
+                name="fullName" 
+                placeholder="Jane Doe" 
+                required 
+                aria-required="true"
+                autocomplete="name">
+              <span id="name-error" class="field-error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field-group">
+              <label for="contact-email">Email Address <span class="req-indicator" aria-hidden="true">*</span></label>
+              <input 
+                type="email" 
+                id="contact-email" 
+                name="email" 
+                placeholder="jane.doe@example.com" 
+                required 
+                aria-required="true"
+                autocomplete="email">
+              <span id="email-error" class="field-error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field-group">
+              <label for="contact-subject">Inquiry Subject <span class="req-indicator" aria-hidden="true">*</span></label>
+              <input 
+                type="text" 
+                id="contact-subject" 
+                name="subject" 
+                placeholder="Order tracking query" 
+                required 
+                aria-required="true">
+              <span id="subject-error" class="field-error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field-group">
+              <label for="contact-message">Detailed Message <span class="req-indicator" aria-hidden="true">*</span></label>
+              <textarea 
+                id="contact-message" 
+                name="message" 
+                rows="6" 
+                placeholder="Please describe your system specifications or issues in depth..." 
+                required 
+                aria-required="true"></textarea>
+              <span id="message-error" class="field-error-msg" aria-live="polite"></span>
+            </div>
+
+            <div class="form-action-row">
+              <button type="submit" class="btn btn-primary w-100">Transmit Secure Message</button>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="footer-columns-wrapper">
+      <div class="footer-brand-column">
+        <span class="footer-logo">VELOCE<span class="logo-dot">.</span></span>
+        <p class="footer-pitch-text">Architecting premium, streamlined workspace gear tailored for performance-centric developers and remote engineers.</p>
+      </div>
+      <div class="footer-nav-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="products.html">Product Catalog</a></li>
+          <li><a href="about.html">About Team Vision</a></li>
+          <li><a href="contact.html">Support Desk</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal-column">
+        <h3>Compliance</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">WCAG Accessibility Statement</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar"><p>&copy; 2026 VELOCE Systems Inc. All rights reserved.</p></div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

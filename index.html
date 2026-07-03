@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veloce | Premium Tech E-Commerce Store</title>
+  <meta name="description" content="Discover Veloce, a curated shop for premium modern audio gear, gadgets, and workspace essentials. Explore our top-tier catalog with lightning-fast delivery.">
+  <meta name="keywords" content="e-commerce, tech accessories, minimal workspace, audio gear, premium gadgets, buy electronics online">
+  <meta name="author" content="Veloce Dev Team">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner" class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" aria-label="Veloce Home Page"><strong>VELOCE</strong><span class="logo-dot">.</span></a>
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="cart-nav-item">
+            <a href="cart.html" class="nav-link cart-link-badge" aria-label="View Shopping Cart">
+              Cart <span id="cart-counter-badge" class="cart-badge-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-grid-container">
+        <div class="hero-text-content">
+          <span class="hero-tagline">Engineered for Perfection</span>
+          <h1 id="hero-title">Elevate Your Everyday Digital Workspace</h1>
+          <p class="hero-lead-text">Explore a high-end curated catalog of ergonomic tech essentials, high-fidelity audio equipment, and minimal desk accessories tailored for modern professionals.</p>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-primary">Shop Full Catalog</a>
+            <a href="about.html" class="btn btn-secondary">Our Philosophy</a>
+          </div>
+        </div>
+        <div class="hero-visual-container">
+          <div class="hero-placeholder-graphic" role="img" aria-label="Minimal desktop workspace layout visualization box">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-preview" aria-labelledby="categories-heading">
+      <div class="section-header-row">
+        <h2 id="categories-heading">Shop by Collections</h2>
+        <p class="section-subtitle">Meticulously categorized layout setups built for streamlined discovery.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card" style="--accent-color: #6366f1;">
+          <div class="cat-content"><h3>Audio</h3><p>Studio monitors &amp; wireless headphones.</p><a href="products.html?category=Audio" class="cat-link">Browse Collection &rarr;</a></div>
+        </div>
+        <div class="category-card" style="--accent-color: #0ea5e9;">
+          <div class="cat-content"><h3>Peripherals</h3><p>Mechanical decks &amp; high-precision mice.</p><a href="products.html?category=Peripherals" class="cat-link">Browse Collection &rarr;</a></div>
+        </div>
+        <div class="category-card" style="--accent-color: #ec4899;">
+          <div class="cat-content"><h3>Lighting</h3><p>Smart monitor lightbars &amp; ambient arrays.</p><a href="products.html?category=Lighting" class="cat-link">Browse Collection &rarr;</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-products" aria-labelledby="featured-heading">
+      <div class="section-header-row">
+        <h2 id="featured-heading">Featured Innovations</h2>
+        <p class="section-subtitle">Our top recommendations for this season's premium upgrades.</p>
+      </div>
+      <div id="featured-products-container" class="products-grid-layout">
+        <p class="loading-fallback-message">Syncing latest innovations catalog shelf...</p>
+      </div>
+      <div class="view-all-footer"><a href="products.html" class="btn btn-outline">Explore All Products</a></div>
+    </section>
+
+    <!-- Shared Global Quick View Details Modal Layout Component -->
+    <div id="quickview-modal" class="modal-overlay-wrapper" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <div class="modal-content-card">
+        <button id="close-modal-btn" class="modal-close-trigger" aria-label="Close product view details modal window">&times;</button>
+        <div class="modal-body-layout">
+          <div class="modal-media-pane"><div id="modal-product-img-fallback" class="modal-img-placeholder"></div></div>
+          <div class="modal-details-pane">
+            <span id="modal-product-category" class="product-badge-tag">Category</span>
+            <h3 id="modal-product-title">Product Headline Title</h3>
+            <p id="modal-product-price" class="product-card-price">$0.00</p>
+            <p id="modal-product-description" class="product-detail-narrative">Detailed summary specifications go here...</p>
+            <div class="modal-cta-group"><button id="modal-add-to-cart-btn" class="btn btn-primary w-100">Add to Bag</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="footer-columns-wrapper">
+      <div class="footer-brand-column">
+        <span class="footer-logo">VELOCE<span class="logo-dot">.</span></span>
+        <p class="footer-pitch-text">Architecting premium, streamlined workspace gear tailored for performance-centric developers and remote engineers.</p>
+      </div>
+      <div class="footer-nav-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="products.html">Product Catalog</a></li>
+          <li><a href="about.html">About Team Vision</a></li>
+          <li><a href="contact.html">Support Desk</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal-column">
+        <h3>Compliance</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">WCAG Accessibility Statement</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar"><p>&copy; 2026 VELOCE Systems Inc. All rights reserved.</p></div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

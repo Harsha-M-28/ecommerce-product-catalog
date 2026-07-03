@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Veloce Premium Catalog</title>
+  <meta name="description" content="Browse the complete catalog of Veloce products. Filter by audio, mechanical peripherals, and smart workspace lighting. Find your next system upgrade.">
+  <meta name="keywords" content="mechanical keyboards, studio monitors, workspace accessories, minimalist tech gear">
+  <meta name="author" content="Veloce Dev Team">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner" class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" aria-label="Veloce Home Page"><strong>VELOCE</strong><span class="logo-dot">.</span></a>
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link active" aria-current="page">Products</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="cart-nav-item">
+            <a href="cart.html" class="nav-link cart-link-badge" aria-label="View Shopping Cart">
+              Cart <span id="cart-counter-badge" class="cart-badge-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Catalog Navigation Title and Active UI Tools -->
+    <section class="catalog-dashboard-section" aria-labelledby="catalog-main-title">
+      <div class="section-header-row">
+        <h1 id="catalog-main-title">Premium Catalog</h1>
+        <p class="section-subtitle">Filter, search, and discover high-precision hardware systems.</p>
+      </div>
+
+      <!-- Controls UI Toolbar Panel (Flexbox & Grid managed) -->
+      <div class="catalog-filter-bar">
+        <!-- Search Input Unit Component -->
+        <div class="search-box-wrapper">
+          <label for="catalog-search-input" class="visually-hidden">Search product inventory</label>
+          <input 
+            type="search" 
+            id="catalog-search-input" 
+            placeholder="Search e.g., Keyboard, Monitor..." 
+            aria-label="Search through product names or terms">
+        </div>
+
+        <!-- Filter Category Tabs Component -->
+        <div class="filter-tabs-wrapper" role="group" aria-label="Filter products by collection category">
+          <button class="filter-tab-btn active" data-filter="all">All Ecosystems</button>
+          <button class="filter-tab-btn" data-filter="Audio">Audio</button>
+          <button class="filter-tab-btn" data-filter="Peripherals">Peripherals</button>
+          <button class="filter-tab-btn" data-filter="Lighting">Lighting</button>
+        </div>
+      </div>
+
+      <!-- Status Indicator Alert for Screen Readers / Live Changes -->
+      <div id="search-status-announcer" class="visually-hidden" role="status" aria-live="polite"></div>
+
+      <!-- Main Dynamic Grid Destination -->
+      <div id="all-products-container" class="products-grid-layout">
+        <p class="loading-fallback-message">Populating ecosystem elements...</p>
+      </div>
+    </section>
+
+    <!-- Reusable Quick View Details Modal Layout Component -->
+    <div id="quickview-modal" class="modal-overlay-wrapper" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+      <div class="modal-content-card">
+        <button id="close-modal-btn" class="modal-close-trigger" aria-label="Close product view details modal window">&times;</button>
+        <div class="modal-body-layout">
+          <div class="modal-media-pane"><div id="modal-product-img-fallback" class="modal-img-placeholder"></div></div>
+          <div class="modal-details-pane">
+            <span id="modal-product-category" class="product-badge-tag">Category</span>
+            <h3 id="modal-product-title">Product Headline Title</h3>
+            <p id="modal-product-price" class="product-card-price">$0.00</p>
+            <p id="modal-product-description" class="product-detail-narrative">Detailed summary specifications go here...</p>
+            <div class="modal-cta-group"><button id="modal-add-to-cart-btn" class="btn btn-primary w-100">Add to Bag</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="footer-columns-wrapper">
+      <div class="footer-brand-column">
+        <span class="footer-logo">VELOCE<span class="logo-dot">.</span></span>
+        <p class="footer-pitch-text">Architecting premium, streamlined workspace gear tailored for performance-centric developers and remote engineers.</p>
+      </div>
+      <div class="footer-nav-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="products.html">Product Catalog</a></li>
+          <li><a href="about.html">About Team Vision</a></li>
+          <li><a href="contact.html">Support Desk</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal-column">
+        <h3>Compliance</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">WCAG Accessibility Statement</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar"><p>&copy; 2026 VELOCE Systems Inc. All rights reserved.</p></div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart | Veloce Systems</title>
+  <meta name="description" content="Review your pending premium workspace selections, modify hardware quantities, and proceed to secure checkout.">
+  <meta name="author" content="Veloce Dev Team">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header role="banner" class="site-header">
+    <div class="header-container">
+      <a href="index.html" class="logo" aria-label="Veloce Home Page"><strong>VELOCE</strong><span class="logo-dot">.</span></a>
+      <button class="nav-toggle-btn" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle Navigation Menu">
+        <span class="hamburger-bar"></span><span class="hamburger-bar"></span><span class="hamburger-bar"></span>
+      </button>
+      <nav id="primary-nav" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="products.html" class="nav-link">Products</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="cart-nav-item">
+            <a href="cart.html" class="nav-link cart-link-badge active" aria-current="page" aria-label="View Shopping Cart">
+              Cart <span id="cart-counter-badge" class="cart-badge-count">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="cart-dashboard-section" aria-labelledby="cart-main-title">
+      <div class="section-header-row">
+        <h1 id="cart-main-title">Shopping Bag</h1>
+        <p class="section-subtitle">Review configuration options before deploying capital.</p>
+      </div>
+
+      <!-- Main Cart Functional Split Layout (Grid Managed) -->
+      <div class="cart-layout-grid">
+        
+        <!-- Left Side: List of Selected Items -->
+        <div class="cart-items-column">
+          <!-- Dynamic target node mounted by cart.js logic script -->
+          <div id="cart-items-container">
+            <p class="loading-fallback-message">Reading local device memory arrays...</p>
+          </div>
+        </div>
+
+        <!-- Right Side: Sticky Checkout Summary Breakdown Panel -->
+        <div class="cart-summary-column">
+          <div class="summary-sticky-card">
+            <h2>Order Summary</h2>
+            
+            <div class="summary-line-item">
+              <span>Subtotal</span>
+              <span id="summary-subtotal">$0.00</span>
+            </div>
+            <div class="summary-line-item">
+              <span>Shipping</span>
+              <span id="summary-shipping">Complimentary</span>
+            </div>
+            <div class="summary-line-item">
+              <span>Estimated Tax</span>
+              <span id="summary-tax">$0.00</span>
+            </div>
+            
+            <hr class="summary-divider" style="display: block; border: 0; border-top: 1px solid var(--border-color); margin: 1rem 0;">
+            
+            <div class="summary-line-item total-row">
+              <strong>Order Total</strong>
+              <strong id="summary-total">$0.00</strong>
+            </div>
+
+            <button id="checkout-trigger-btn" class="btn btn-primary w-100" style="margin-top: 1.5rem;">Proceed to Secure Checkout</button>
+            <p class="security-disclaimer">⚡ Secure data processing enabled. Local storage persistence loop active.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="footer-columns-wrapper">
+      <div class="footer-brand-column">
+        <span class="footer-logo">VELOCE<span class="logo-dot">.</span></span>
+        <p class="footer-pitch-text">Architecting premium, streamlined workspace gear tailored for performance-centric developers and remote engineers.</p>
+      </div>
+      <div class="footer-nav-column">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="products.html">Product Catalog</a></li>
+          <li><a href="about.html">About Team Vision</a></li>
+          <li><a href="contact.html">Support Desk</a></li>
+        </ul>
+      </div>
+      <div class="footer-legal-column">
+        <h3>Compliance</h3>
+        <ul>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">WCAG Accessibility Statement</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom-bar"><p>&copy; 2026 VELOCE Systems Inc. All rights reserved.</p></div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
